@@ -15,3 +15,6 @@ Ans:
 
 Q6: Sensitive Data Exposure (Information Leakage).
 Ans: mask info in logs
+
+Q7: Redacting a secrets
+Ans:

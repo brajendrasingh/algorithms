@@ -1,2 +1,6 @@
 Q1: How to implement your own cache with auto cleanup?
 Ans: ConcurrentHashMap for thread safety, Store values with expiry time, Use ScheduledExecutorService for removing expired entries.
+
+
+Q2: Create a complete system design for a user authentication system: signup, login, logout
+Ans:

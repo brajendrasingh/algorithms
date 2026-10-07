@@ -1,5 +1,5 @@
 Q0: Types of Token
-Ans: JWT, Opaque, 
+Ans: JWT(can validate token locally w/o any call), Opaque(have to call server for token validation) 
 
 Q1: What is JWT(JSON Web Token)?
 Ans: JWT is composed of 3 parts separated by dots (.): Header, Payload, and Signature. JWT use Base64URL encoding. JWT Header & Payload are encoded but Signature are both signed and encoded.

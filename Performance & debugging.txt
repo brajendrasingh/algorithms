@@ -15,7 +15,7 @@ Q4: EXPLAIN ANALYZE vs EXPLAIN
 Ans:EXPLAIN: Does not run the query
 EXPLAIN ANALYZE: Runs the query entirely
 
-Q5: Core dumps vs Heap dump?
+Q5: Core dumps vs Heap dump vs thread dump?
 Ans: Core dumps: JVM crashes snapshot
 Heap dump: When java app run out of memory(outOfMemoryError) or has a memory leak
 

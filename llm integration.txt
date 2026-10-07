@@ -1,0 +1,30 @@
+Q1: How to select llm model?
+Ans: Type of work(coding, reasoning, summarization), Context Windows, Cost, Integration Compatibility, Latency, Avoid Vendor Lock-in(Multi-Model llm)
+
+Q2: How to select embedding model
+Ans: based on (1)search type like document, Semantic(by word meaning) search, classification
+(2) Language Support: English, multilingual, Hindi
+(3) Embedding Dimensions: higher will give more Accuracy & Multilingual support
+
+Q3: How to select reranking model
+Ans: Domain-specific reranking model, Language Supports, Context Length, Cost
+
+Q4: Can we use open-source embedding/rerankers model with a proprietary LLM or vice versa?
+Ans: Yes, we can freely mix & match open-source & proprietary.
+
+Q5: Guardrails?
+Ans:Guardrails Input(Pre-Processing=regex based checks), Guardrails Output(Post-Processing=Hallucination & fact-checking,Structured syntax response)
+As of now there is no lib for java but we can use spring security, Jakarta validation etc
+
+Q6:
+Ans:
+
+Q7:
+Ans:
+
+Q8:
+Ans:
+
+Q9:
+Ans:
+

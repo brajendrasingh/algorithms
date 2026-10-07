@@ -34,5 +34,8 @@ Ans: Role, CONTEXT(java,framework,buildTool,db), Task, CONSTRAINTS(backward comp
 Q8: How to create AI agent?
 Ans: Create proper prompt, put it in .github/agents/junit-test-generator.agent.md, then include in copilot context
 
-Q9:
-Ans:
+Q9: AI developer Roles
+Ans: RAG, AI workflows, agents, MCP Tool, calling, Embeddings, vector DB, chunking, retrieval, AI Gateway, Fine-tuning, Reranking,
+
+Q10: On what basis you will select llm model?
+Ans: context or something else
