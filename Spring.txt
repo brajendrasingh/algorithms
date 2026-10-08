@@ -11,3 +11,12 @@ Controller
 Q2: Where is used @ConditionalOn?
 Ans: Spring will normally create all bean every time the application starts. But you don't want it when It isn't being used.
 @Conditional allows Spring to register a bean or configuration only when a specified condition is satisfied.
+
+Q3:
+Ans:
+
+Q4:
+Ans:
+
+Q5:
+Ans:

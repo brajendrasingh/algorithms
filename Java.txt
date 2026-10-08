@@ -18,3 +18,15 @@ ForkJoinPool: (1)One queue per worker thread (2)Algorithm:Work-stealing:
 Q6: Future(Java 5) vs CompletableFuture(Java 8)
 Ans:Future: Blocking
 CompletableFuture: Non-blocking, Chaining, Combining, exceptionally 
+
+Q7: When & why to use virtual threads? 
+Ans: Virtual threads improve concurrency, not CPU throughput. 
+High Throughput(millions of concurrent tasks), Low Memory Footprint(OS threads take up roughly 1 MB of stack, whereas virtual threads consume a tiny fraction), No Thread Pooling Needed
+Use when I/O-Bound Workloads: file reading/writing, or remote HTTP requests(REST API calls), Database queries
+NOT to Use Virtual Threads: CPU-Intensive Tasks(heavy computations, Image/video processing)
+
+Q8:
+Ans:
+
+Q9:
+Ans:

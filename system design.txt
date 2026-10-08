@@ -3,4 +3,11 @@ Ans: ConcurrentHashMap for thread safety, Store values with expiry time, Use Sch
 
 
 Q2: Create a complete system design for a user authentication system: signup, login, logout
+Ans: Password hash using PasswordEncoder : String hash = passwordEncoder.encode(request.password());
+PasswordEncoder implementations(salting and BCrypt/Argon2)
+
+Data type for password: prefered char[](reason: Once created password may remain in memory until the JVM's garbage collector removes object, char[] password = {'M', 'y', 'P', 'a', 's', 's'};  Arrays.fill(password, '\0');) but now we can use string(immutable so can not do password.clear())
+
+
+Q3:
 Ans:

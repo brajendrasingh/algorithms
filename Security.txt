@@ -30,8 +30,12 @@ HTTP Request -> DelegatingFilterProxy -> Spring Security FilterChain -> BearerTo
 
 HTTP Request -> Spring Security FilterChain -> Authentication Provider -> UserDetailsService  -> UserDB =>if success: SecurityContext -> SecurityContextHolder  -> Authorization
 
-Q8:
-Ans:
+Q8: Encryption vs Encoding vs hashing 
+Ans: Encoding: Base64, ASCII, Unicode, URL encoding, compatibility and usability across different systems, networks, and applications
+
+Encryption(Secrecy): AES, RSA, HTTPS/TLS, only if you have the correct decryption key
+
+Hashing: MD5, SHA-256, bcrypt
 
 Q9:
 Ans:

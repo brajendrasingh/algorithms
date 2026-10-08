@@ -1,3 +1,10 @@
+Q0: Best llm for which task
+Ans:Claude = coding
+    Deepseek: Reasoning & Math
+    GPT: multimodality
+    Gemini: Google Workspace integration
+	Llama: fine-tuning flexibility, Open-weight ecosystem
+
 Q1: How to select llm model?
 Ans: Type of work(coding, reasoning, summarization), Context Windows, Cost, Integration Compatibility, Latency, Avoid Vendor Lock-in(Multi-Model llm)
 
@@ -15,16 +22,20 @@ Ans: Yes, we can freely mix & match open-source & proprietary.
 Q5: Guardrails?
 Ans:Guardrails Input(Pre-Processing=regex based checks), Guardrails Output(Post-Processing=Hallucination & fact-checking,Structured syntax response)
 As of now there is no lib for java but we can use spring security, Jakarta validation etc
+Python: Guardrails AI/NVIDIA NeMo(Open-Source), LangChain Guardrails, Amazon Bedrock Guardrails
 
-Q6:
-Ans:
+Q6: Why RAG instead of fine-tuning?
+Ans: Fine-tuning: used for changing Tone, style, or output format, for update have to retrain that is costly
+RAG: Real time data updates, can automatically cite the exact source document, update method & cost(like edit the document)
 
-Q7:
-Ans:
+Q7: Reranking model
+Ans: Cohere Rerank, BGE Reranker
+Generally follow: Top 20 retrieval followed by top 5 reranking
 
-Q8:
-Ans:
+Q8: Small Language Model (SLM)
+Ans: Qwen3.5-4B, Gemma 4 E4B, Phi(Phi 4)
 
-Q9:
-Ans:
+Q9: Vector database vs relational database
+Ans: RDBMS: Search Mechanism(exact, deterministic matches), Data Model(tables), Indexing Strategy(B-Trees, Hash indexes), Logic basis(AND,OR,NOT)
+Vector: Search Mechanism(Semantic similarity), Data Model(numerical vectors embeddings), Indexing Strategy(ANN), Logic basis(Distance metrics:cosine)
 
