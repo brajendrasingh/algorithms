@@ -1,0 +1,8 @@
+Q1: ktable vs globalktable
+Ans: 
+
+Q2: auto.offset.reset setting 
+Ans: latest(Default), earliest, none, by_duration:PnDTnHnMn.nS 
+
+Q3: 
+Ans:

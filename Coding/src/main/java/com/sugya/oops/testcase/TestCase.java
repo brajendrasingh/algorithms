@@ -1,4 +1,4 @@
-package com.sugya.testcase;
+package com.sugya.oops.testcase;
 
 import java.io.File;
 import java.io.PrintStream;

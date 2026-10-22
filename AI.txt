@@ -37,5 +37,9 @@ Ans: Create proper prompt, put it in .github/agents/junit-test-generator.agent.m
 Q9: AI developer Roles
 Ans: RAG, AI workflows, agents, MCP Tool, calling, Embeddings, vector DB, chunking, retrieval, AI Gateway, Fine-tuning, Reranking,
 
-Q10: On what basis you will select llm model?
-Ans: context or something else
+Q10: llm models?
+Ans: Qwen(1, 1.5, 2, 2.5, 3, 3.5, 3.8) use in local:Qwen3-4B, Coding, Context, Reasoning, Multilingual
+
+Q11: How to create an Agentic AI workflow?
+Ans: main thing in this is tool calling
+

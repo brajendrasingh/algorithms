@@ -1,9 +1,7 @@
 package com.sugya;
 
-import com.sugya.spg.SPG;
-import com.sugya.stream.JavaNumericStream;
-import com.sugya.stream.JavaObjectStream;
-import com.sugya.stream.JavaStringStream;
+import com.sugya.algo.spg.SPG;
+import com.sugya.algo.stream.JavaObjectStream;
 
 import java.util.*;
 
@@ -21,7 +19,7 @@ public class Main {
 
     public static void bits() {
         System.out.println("********************************Bits************************************");
-        com.sugya.bitmagic.Bitmagic bit = new com.sugya.bitmagic.Bitmagic();
+        com.sugya.algo.bitmagic.Bitmagic bit = new com.sugya.algo.bitmagic.Bitmagic();
         Random r = new Random();
         int a = r.nextInt(30);
         int b = r.nextInt(10);
@@ -53,7 +51,7 @@ public class Main {
         for (int i = 0; i < arr.length; i++)
             arr[i] = r.nextInt(50);
 
-        com.sugya.array.Array a = new com.sugya.array.Array();
+        com.sugya.algo.array.Array a = new com.sugya.algo.array.Array();
         /*
          * System.out.println(Arrays.toString(arr)+" Sum of array's elements  "+a
          * .sumOfArray(arr));
@@ -71,14 +69,14 @@ public class Main {
     public static void pattern() {
         System.out
                 .println("******************************Pattern**************************************");
-        com.sugya.pattern.Pattern p = new com.sugya.pattern.Pattern();
+        com.sugya.algo.pattern.Pattern p = new com.sugya.algo.pattern.Pattern();
         p.printStar(5);
         p.printTriangle(5);
     }
 
     public static void string() {
         System.out.println("**********************String***************************");
-        com.sugya.string.StringCode s = new com.sugya.string.StringCode();
+        com.sugya.algo.string.StringCode s = new com.sugya.algo.string.StringCode();
         String[] names = new String[]{"Tree", "Apple", "Van", "Cat"};
         /*
          * // System.out.println("Names are  " + Arrays.asList(names)); //
@@ -111,7 +109,7 @@ public class Main {
 
     public static void matrix() {
 
-        com.sugya.matrix.Matrix m = new com.sugya.matrix.Matrix();
+        com.sugya.algo.matrix.Matrix m = new com.sugya.algo.matrix.Matrix();
         Scanner sc = new Scanner(System.in);
         int a[][];
         int b[][];
@@ -139,7 +137,7 @@ public class Main {
     }
 
     public static void thread() {
-        com.sugya.thread.Threads th = new com.sugya.thread.Threads();
+        com.sugya.algo.thread.Threads th = new com.sugya.algo.thread.Threads();
         Thread t = new Thread(th);
         t.start();
         System.out.println("===============");

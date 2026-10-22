@@ -1,4 +1,4 @@
-package com.sugya.thread;
+package com.sugya.algo.thread;
 
 public class Threads extends Thread {
 

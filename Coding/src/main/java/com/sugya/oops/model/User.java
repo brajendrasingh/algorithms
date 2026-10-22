@@ -1,7 +1,7 @@
 /**
  * 
  */
-package com.sugya.model;
+package com.sugya.oops.model;
 
 import java.io.Serializable;
 

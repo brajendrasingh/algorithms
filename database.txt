@@ -16,3 +16,13 @@ Ans: It is used by db administrators. AWR report shows data captured between two
 
 Q5: Database locking
 Ans: Database Level, Table Level, Page-Level, Row Level
+
+Q6: How does PostgreSQL handle concurrency?
+Ans: using Multi-Version Concurrency Control(MVCC)
+ 
+Q7: Concurrency control ways in database?
+Ans: MVCC, OCC, Lock-based(row, table locks) etc.
+
+Q8: 
+Ans:
+

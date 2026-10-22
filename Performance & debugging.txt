@@ -24,3 +24,10 @@ Ans: Process of monitoring and analyzing a Java application's behavior at runtim
 CPU Profiling:
 Memory Profiling: 
 Thread Profiling:
+
+Q7: To prevent multiple submissions or accidental resubmissions on a web portal? How to prevent form from submitting multiple times from client side?
+Ans: Client-side UX controls: disable submit button, display spinner or transparent overlay
+Architecture patterns: Idempotency Validation, DB Upserts(INSERT IGNORE)
+
+Q8: How you handle canceling a submitted request?
+Ans: Define request statuses, Idempotency, if not canceling button then cancel it manually using Request ID, compensation transaction

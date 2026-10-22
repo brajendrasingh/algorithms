@@ -1,4 +1,4 @@
-package com.sugya.bitmagic;
+package com.sugya.algo.bitmagic;
 
 public class Bitmagic {
 

@@ -51,3 +51,8 @@ Ans: Database, Async api call(External API), Broker, Filesystem, Cache
 1)DB & DB = Saga (2)DB & broker = Transactional Outbox (3) DB & Async api call (4)DB & Filesystem (5)DB + Cache(No need of transaction) (6)Broker + Broker (7)API + API
 
 Outbox: Outbox Event, Outbox table, outbox processor, marks message as processed or delete
+
+
+Q13: What is event sourcing(is an architectural pattern)?
+Ans: Store every important change to an entity as an event, rather than storing only its latest state. Every state change is stored as a separate event. Example: RequestSubmitted -> RequestUpdated -> RequestCancelled
+For storing use(using outbox pattern): PostgreSQL + Apache Kafka

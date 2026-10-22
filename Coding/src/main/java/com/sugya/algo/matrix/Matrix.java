@@ -1,4 +1,4 @@
-package com.sugya.matrix;
+package com.sugya.algo.matrix;
 
 import java.util.Random;
 

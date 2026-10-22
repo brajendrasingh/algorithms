@@ -1,4 +1,4 @@
-package com.sugya.spg;
+package com.sugya.algo.spg;
 
 import java.util.*;
 

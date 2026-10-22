@@ -39,3 +39,4 @@ Q9: Vector database vs relational database
 Ans: RDBMS: Search Mechanism(exact, deterministic matches), Data Model(tables), Indexing Strategy(B-Trees, Hash indexes), Logic basis(AND,OR,NOT)
 Vector: Search Mechanism(Semantic similarity), Data Model(numerical vectors embeddings), Indexing Strategy(ANN), Logic basis(Distance metrics:cosine)
 
+Q10: Model & their strength?

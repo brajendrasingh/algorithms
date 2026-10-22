@@ -1,4 +1,4 @@
-package com.sugya.array;
+package com.sugya.algo.array;
 
 import java.util.Arrays;
 

@@ -1,4 +1,4 @@
-package com.sugya.string;
+package com.sugya.algo.string;
 
 import java.util.ArrayList;
 import java.util.Arrays;

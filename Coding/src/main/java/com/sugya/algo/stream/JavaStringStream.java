@@ -1,4 +1,4 @@
-package com.sugya.stream;
+package com.sugya.algo.stream;
 
 import java.util.Arrays;
 import java.util.List;

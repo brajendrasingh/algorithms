@@ -1,4 +1,4 @@
-package com.sugya.pattern;
+package com.sugya.algo.pattern;
 
 public class Pattern {
 
