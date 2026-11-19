@@ -62,3 +62,9 @@ Ans: Lambda is Event driven and trigger based, used for short lived task. We upl
 
 Q15: How to run a cron job in aws?
 Ans: Scheduler(EventBridge/AWS Batch) that fires at a specific time, compute target(Lambda/Fargate) that executes code.
+
+Q16: Terraform vs CloudFormation Infrastructure as Code (IaC)
+Ans: 
+
+Q17: Explain the concept of an Auto Scaling Group (ASG).  Manual scaling or Auto Scaling ?
+Ans: 

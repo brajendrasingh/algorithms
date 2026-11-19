@@ -43,3 +43,8 @@ Ans: Qwen(1, 1.5, 2, 2.5, 3, 3.5, 3.8) use in local:Qwen3-4B, Coding, Context, R
 Q11: How to create an Agentic AI workflow?
 Ans: main thing in this is tool calling
 
+Q12: Chunking stretegy types?
+Ans:
+
+Q13: Why Vector db is not needed everywhere like agentic flow
+Ans: used tools

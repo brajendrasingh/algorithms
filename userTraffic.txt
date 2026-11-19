@@ -1,0 +1,32 @@
+Q1: Resource required for Running a Single Standard Instances of spring boot app?
+Ans:1 to 2 vCPUs and 1 GB to 2 GB of RAM, Disk: 10 GB – 20 GB
+
+Q2: How many user or request a single standard Spring Boot instance can handle?
+Ans: Here Default Embedded Tomcat Limits also play important role: 
+ server.tomcat.threads.max=200
+ server.tomcat.max-connections=8192
+ server.tomcat.accept-count=100
+
+Q3: Smallest AWS EC2 Instance Sizes? Like Nano(2 vCPUs,0.5 GiB RAM)<Micro(1 or 2 vCPUs,1GB RAM)<Small(2 vCPUs,2GB RAM)<Medium(2 vCPUs,4 GB RAM)
+Ans: Nano Size: 2 vCPUs and 0.5 GiB of RAM
+ Spring Boot app requires: Small size
+
+Q4: How to Handle 1 million requests or user in Java Spring Boot app? 
+Ans: Load balancing, Non-blocking application design, aggressive caching, database optimization, & horizontal infrastructure scaling
+
+
+Q5: Relationship between a User and a Request?
+Ans: one-to-many multiplier: single active user almost always generates multiple network requests during a single visit or session
+Total Daily Requests = Daily Active Users(DAU) X Sessions per Day X Requests per Session
+
+Q6: Do no of requests impact the scalability of a UI framework like Angular?
+Ans: Use CDN
+
+Q7: Scaling your springboot application tier does not automatically mean your database needs to scale at the same time?
+Ans:
+
+Q8: How to Simulate Logged-In Users (Load Testing) in springboot app?
+Ans: JMeter, Grafana k6,
+
+Q9: How to test how many requests per second (RPS) or concurrent users your Spring Boot application can handle?
+Ans: JMeter, Grafana k6, Nodered

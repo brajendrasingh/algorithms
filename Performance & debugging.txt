@@ -31,3 +31,32 @@ Architecture patterns: Idempotency Validation, DB Upserts(INSERT IGNORE)
 
 Q8: How you handle canceling a submitted request?
 Ans: Define request statuses, Idempotency, if not canceling button then cancel it manually using Request ID, compensation transaction
+
+Q9: Step by step guide to debug slow application? or finding or Identify the exact bottleneck? Check the impact(globally, specific regions or client hardware)
+Ans: Reach or Scope: Is entire application slow, or is the lag isolated to specific endpoints, pages, or features?
+1)Timeline: Lag is constant, intermittent, or tied to a specific action (like clicking a button or loading a report etc.)
+2)Isolate the Layer(FE or BE): browser’s Developer Tools (F12)
+3)Test api latency:  
+4)(a)Code Execution: Third-party API timeout or memory leaks(or Excessive allocations) or cpu(inefficient algorithms)
+4)(b)Database: Locks & Thread Pools, Log Slow Queries, Execution Plans
+4)(c)Infrastructure & Server Resources: Running server issue, Garbage Collection, Container Limits
+4)(d)Network & Content Delivery: DNS & Payload Size
+5) Measure again to verify improvement : after applying fix.
+ 
+Q10: A sudden slowdown in an application
+Ans: a recent software or update glitch or new release
+
+Q11: If an application running slow how do you investigate the reason behind this?
+Ans:
+
+Q12: If an application crashing how do you investigate the reason behind this?
+Ans: startup logs
+
+Q13: Cache Stampede or Dogpile Problem in System Design
+Ans: 
+
+Q14: Zero downtime during traffic spikes
+Ans: 
+
+Q15: Why we must restart our servers in productions?
+Ans: delete garbage by restart

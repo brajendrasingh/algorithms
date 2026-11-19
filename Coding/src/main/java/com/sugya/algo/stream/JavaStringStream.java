@@ -53,4 +53,14 @@ public class JavaStringStream {
         Map<String, Long> frequencyMap = Arrays.stream(words).collect(Collectors.groupingBy(word -> word, Collectors.counting()));
         System.out.println(frequencyMap);// Output: {banana=2, cherry=1, apple=3}
     }
+
+    public void commaSeparated() {
+        List<Integer> numbersList = Arrays.asList(1, 2, 3, 4, 5);
+        String numbers = numbersList.stream().map(String::valueOf).collect(Collectors.joining(", "));
+        System.out.println(numbers);
+
+        List<String> stringArray = Arrays.asList("java", "sql", "python", "java", "typescript");
+        String strings = stringArray.stream().sorted().collect(Collectors.joining(", "));
+        System.out.println(strings);
+    }
 }

@@ -1,0 +1,26 @@
+Note: Angular version: 20: Supported(LTS Only - Expiring: November 28, 2026)
+
+Q1: Version-wise feature timeline?
+Ans: Version-2: Component, Decorators, DI, Routing, RxJS-based reactive programming, HttpModule, TypeScript (1.8-2.1)
+Version-5: Progressive web app support(PWA), HttpClient(was introduced in v4)
+Version-9: Ivy became the default compiler and renderer(before this: View Engine/Renderer2 was used) 
+Version-14: Standalone components, strictly typed reactive forms, inject() function, CLI autocomplete 
+Version-16: Signals developer preview,
+Version-17: New control flow (@if, @for, @switch), @defer, new build system(Webpack replaced by esBuild)
+Version-21: Zoneless change detection stable, Vitest(default test runner), Signal Forms and Angular Aria developer previews, AI-oriented tooling
+Version-22(latest): asynchronous signal APIs stable, AI development workflow enhancements
+
+Q2: Vitest vs Jasmine & Karma
+Ans:Jasmine:testing framework: for desribe, it, expect 
+    Karma: act as a test runner for opening browser
+    Istanbul: code coverage
+    Vitest: does both, and for code coverage uses V8(default) or older lib(Istanbul)
+
+Q3: Webpack(bundling & compilation) vs esBuild(bundler & TypeScript compiler)
+Ans:
+
+Q4: TestBed? is this removed in latest  version?
+Ans: alternative to: new keyword to create an instance. No, TestBed has not been removed from Angular.
+
+Q5: Sass(.scss)	vs Less(.less)
+Ans: latest: Sass(.scss) but old is still supported

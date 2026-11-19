@@ -23,6 +23,9 @@ public class Sorting {
         Arrays.sort(characters);
         System.out.println(Arrays.toString(characters));
 
+
+        //Character[] result = "str".chars().mapToObj(c -> (char) c).sorted().toArray(Character[]::new);
+
         List<Character> list = new ArrayList<>(List.of('a', 'b', 'c', 'd', 'i', 'h', 'e', 'f', 'g'));
 //      Collections.sort(list, Collections.reverseOrder()); //old way
         list.sort(Comparator.reverseOrder());

@@ -5,8 +5,27 @@ import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
 public class JavaNumericStream {
+
+    public static void splitEvenOdd() {
+        List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 10);
+        Map<Boolean, List<Integer>> map = numbers.stream().collect(Collectors.partitioningBy(n -> n % 2 == 0));
+
+        List<List<Integer>> l = Arrays.asList(map.get(true), map.get(false));
+        System.out.println("Splitted: " + l);
+        System.out.println("===============================");
+        Map<Boolean, Long> m = numbers.stream().collect(Collectors.partitioningBy(num -> (num % 2 == 0), Collectors.counting()));
+        System.out.println(m);
+    }
+
     public void evenNumber() {
         //.filter(n -> n%2 == 0)
+    }
+
+    // very tricky after reversed(): comparingInt((Integer e)->e)
+    public void reverseSort() {
+        List<Integer> list = Arrays.asList(10, 15, 8, 49, 25, 98, 98, 32, 15);
+//        list.stream().sorted(Comparator.comparingInt((Integer e)->e).reversed()).forEach(System.out::println);
+        list.stream().sorted((i1, i2) -> i2 - i1).forEach(System.out::println);
     }
 
     public void maxElement() {

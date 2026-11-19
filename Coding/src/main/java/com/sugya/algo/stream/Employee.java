@@ -5,6 +5,7 @@ import java.util.List;
 public class Employee {
     public int id;
     public String name;
+    public int age;
     public double salary;
     public String city;
     public String dpt;
@@ -15,6 +16,13 @@ public class Employee {
 
     public Employee(String name, double salary, String city) {
         this.name = name;
+        this.salary = salary;
+        this.city = city;
+    }
+
+    public Employee(String name, int age, double salary, String city) {
+        this.name = name;
+        this.age = age;
         this.salary = salary;
         this.city = city;
     }
@@ -46,6 +54,10 @@ public class Employee {
         return name;
     }
 
+    public int getAge() {
+        return age;
+    }
+
     public double getSalary() {
         return salary;
     }
@@ -72,6 +84,6 @@ public class Employee {
 
     @Override
     public String toString() {
-        return "Employee{" + "Id=" + id + ", Name='" + name + '\'' + ", Salary=" + salary + ", City='" + city + '\'' + ", Department='" + dpt + '\'' + '}';
+        return "Employee{" + "Id=" + id + ", Name='" + name + '\'' + ", age=" + age + ", Salary=" + salary + ", City='" + city + '\'' + ", Department='" + dpt + '\'' + '}';
     }
 }

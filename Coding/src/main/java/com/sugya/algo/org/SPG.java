@@ -1,4 +1,4 @@
-package com.sugya.algo.spg;
+package com.sugya.algo.org;
 
 import java.util.*;
 
@@ -106,14 +106,18 @@ public class SPG {
         int prefSum = 0;
         for (int i = 0; i < arr.length; ++i) {
             prefSum += arr[i];
-            if (prefSum == sum)
+            if (prefSum == sum) {
                 res = i + 1;
+            } else if (map.containsKey(prefSum - sum)) {
                 // If prefixSum - k exists in the map then there exist such // subarray from (index of previous prefix + 1) to i.
-            else if (map.containsKey(prefSum - sum))
                 res = Math.max(res, i - map.get(prefSum - sum));
-            if (!map.containsKey(prefSum))
+            }
+            if (!map.containsKey(prefSum)) {
                 map.put(prefSum, i);
+            }
         }
+        System.out.println("Longest: " + res);
+        System.out.println(map);
         return res;
     }
 

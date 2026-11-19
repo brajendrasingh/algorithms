@@ -42,7 +42,7 @@ public class Manipulation {
     }
 
     public void isValidParenthesis() {
-        String[] strArr = {"", "{[()]}", "()()", "(((", "[(()())]", "[[[{}]]]"};
+        String[] strArr = {"", "{[()]}", ")))", "()()", "(((", "[(()())]", "[[[{}]]]"};
         for (String str : strArr) {
             char[] a = str.toCharArray();
             Stack<Character> st = new Stack<>();
@@ -50,6 +50,10 @@ public class Manipulation {
                 if (a[i] == '{' || a[i] == '[' || a[i] == '(') {
                     st.push(a[i]);
                 } else {
+                    if (st.isEmpty()) {
+                        System.out.println(str + ": Invalid");
+                        return;
+                    }
                     char c = st.pop();
                     if (a[i] == ')' && c != '(' || a[i] == '}' && c != '{' || a[i] == ']' && c != '[') {
                         System.out.println(str + ": Invalid");

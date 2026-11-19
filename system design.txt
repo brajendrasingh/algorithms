@@ -11,3 +11,65 @@ Data type for password: prefered char[](reason: Once created password may remain
 
 Q3: 
 Ans:
+
+System Design - Step by Step Roadmap 🌲
+
+├── 01. Foundations
+│ ├── Client-Server
+│ ├── Monolith vs Microservices
+│ ├── Scaling
+│ └── CAP Theorem
+│
+├── 02. Networking
+│ ├── DNS
+│ ├── HTTP/HTTPS
+│ ├── TCP/UDP
+│ └── Load Balancers
+│
+├── 03. APIs
+│ ├── REST
+│ ├── GraphQL
+│ ├── gRPC
+│ └── API Gateway
+│
+├── 04. Databases
+│ ├── SQL vs NoSQL
+│ ├── Indexing
+│ ├── Replication
+│ └── Sharding
+│
+├── 05. Caching
+│ ├── Redis
+│ ├── CDN
+│ ├── Cache Strategies
+│ └── Eviction Policies
+│
+├── 06. Messaging
+│ ├── Kafka
+│ ├── RabbitMQ
+│ ├── Queues
+│ └── Event-Driven Systems
+│
+├── 07. Reliability
+│ ├── High Availability
+│ ├── Fault Tolerance
+│ ├── Retries
+│ └── Circuit Breakers
+│
+├── 08. Observability
+│ ├── Logs
+│ ├── Metrics
+│ ├── Tracing
+│ └── SLA / SLO / SLI
+│
+├── 09. Deployment
+│ ├── Docker
+│ ├── Kubernetes
+│ ├── CI/CD
+│ └── Blue-Green / Canary
+│
+└── 10. Advanced
+├── Serverless
+├── Edge Computing
+├── Distributed Systems
+└── AI-Native Systems

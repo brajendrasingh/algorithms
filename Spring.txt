@@ -12,11 +12,18 @@ Q2: Where is used @ConditionalOn?
 Ans: Spring will normally create all bean every time the application starts. But you don't want it when It isn't being used.
 @Conditional allows Spring to register a bean or configuration only when a specified condition is satisfied.
 
-Q3:
+Q3: @Primary vs @Qualifier? NoUniqueBeanDefinitionException? 
 Ans:
 
-Q4:
-Ans:
+Q4: @Async: to execute heavy or long-running tasks
+Ans: like sending emails, processing files, or making third-party API calls. It runs in separate background thread pool
+Configuration: (1)@EnableAsync, (2)Custom Thread Pool(Default:SimpleAsyncTaskExecutor)
+Ex: @Async("taskExecutor") // 👈 Explicitly links to our custom thread pool bean
+    public void sendEmail(String recipient, String message) {}
+	
+	@Async("taskExecutor")
+    public CompletableFuture<String> fetchUser(String username) {}
+Note: Calling an @Async method from another method in the same class generally does not trigger async execution.
 
-Q5:
+Q5: Tell me used design pattern in this: if we have 2 rest api controller A & b with every thing same and it is decided by the header parameter to call which one
 Ans:
