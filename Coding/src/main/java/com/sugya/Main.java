@@ -5,6 +5,10 @@ import com.sugya.algo.org.SPG;
 import com.sugya.algo.stream.JavaNumericStream;
 import com.sugya.algo.stream.JavaObjectStream;
 import com.sugya.multithreading.virtual.MyVertualThread;
+import com.sugya.newfeature.Java17;
+import com.sugya.newfeature.Java21;
+import com.sugya.newfeature.sealedpermits17.TestUtil;
+
 public class Main {
 
     public static void main(String[] args) {
@@ -13,7 +17,7 @@ public class Main {
 //        new SPG().longestSubArrayWhoseSumIsX(new int[]{1,2,3,4,5,6}, 15);
 //        new SubArray().countSubarraysHavingSumK(new int[]{1,2,3,4,5,6}, 5);
 //        new JavaObjectStream().sortByNumericValue();
-//        new JavaNumericStream().splitEvenOdd();
+//        new JavaNumericStream().printNumbersOnly();
 //        new JavaObjectStream().groupEmployeesByAgeRange();
 //        new JavaObjectStream().groupingByDepartment();
 //        new MyVertualThread().threadBuilderApproach();
@@ -21,7 +25,10 @@ public class Main {
 //        new MyVertualThread().bulkExecution();
 //        new Dttl().countWordOccurrences();
 //        new RegexExample().test();
-        new Wip().groupByDateAndSum();
+//        new Wip().groupByDateAndSum();
+//        new Java17().testSwitchExpression();
+//        new Java21().testSwitchPatternMatching();
+//        new TestUtil().test();
         System.out.println("---------------------------------------------------");
     }
 }
