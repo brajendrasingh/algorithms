@@ -1,0 +1,23 @@
+Q:- Java 8 to Java 21 migration
+Ans:- Check removed APIs, build tools upgrade
+   1) Assess existing application: current versions of all
+   2) Upgrade the build tools
+   3) Upgrade Spring Boot and third-party dependencies
+   4) Identify Java compatibility issues: between Java 8 and Java 21, Removed APIs and deprecated APIs, Java EE modules removed from the JDK
+   5) Update Java source and compiler configuration in build tools
+   6) Fix application code and framework compatibility
+   7) Run unit tests
+   8) Run integration and regression testing, and Performance testing
+   9) Update Docker and CI/CD: base image to 21
+   10)Deploy gradually and monitor: rollout strategy: Staging/Canary/Rolling/Blue-green deployment
+   11)Java 21 modernization: consider modernizing code using Java 21 features
+   
+Q: SpringBoot upgration
+Ans:-
+
+Q: Spring xml to annotation based upgration
+Ans:-
+
+Q:
+Ans:-
+

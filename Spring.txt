@@ -27,3 +27,9 @@ Note: Calling an @Async method from another method in the same class generally d
 
 Q5: Tell me used design pattern in this: if we have 2 rest api controller A & b with every thing same and it is decided by the header parameter to call which one
 Ans:
+
+Q6: Lifecycle hooks and post-processors
+Ans: @PostConstruct(instantiated & after all DI = like initialize caches), @PreDestroy, BeanPostProcessor, @Bean(initMethod = "...", destroyMethod = "...")
+
+Q7:
+Ans:

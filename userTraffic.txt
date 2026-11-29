@@ -30,3 +30,7 @@ Ans: JMeter, Grafana k6,
 
 Q9: How to test how many requests per second (RPS) or concurrent users your Spring Boot application can handle?
 Ans: JMeter, Grafana k6, Nodered
+
+Q10: How many parallel requests can process Apache Tomcat in spring boot?
+Ans: Min 10 req and Max 200 requests in parallel but can accept up to 8,192 + 100 more queued by the OS.
+

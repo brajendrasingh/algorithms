@@ -17,6 +17,17 @@ public class JavaNumericStream {
         System.out.println(m);
     }
 
+    public static void printNumbersOnly() {
+        char[] ch = {'a', 'v', '1', '4'};
+        //new String(ch).chars().filter(Character::isDigit).mapToObj(c -> (char) c).forEach(System.out::println);
+        new String(ch).chars().filter(c -> c >= '0' && c <= '9').mapToObj(c -> (char) c).forEach(System.out::println);
+    }
+
+    public static void print2ndHighest() {
+        List<Integer> list = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9);
+        System.out.println(list.stream().sorted((a, b) -> b - a).skip(1).findFirst().get());
+    }
+
     public void evenNumber() {
         //.filter(n -> n%2 == 0)
     }

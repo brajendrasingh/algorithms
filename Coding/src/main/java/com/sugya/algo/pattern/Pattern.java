@@ -2,6 +2,13 @@ package com.sugya.algo.pattern;
 
 public class Pattern {
 
+	public void testPattern() {
+		System.out.println("******************************Pattern************************************");
+		com.sugya.algo.pattern.Pattern p = new com.sugya.algo.pattern.Pattern();
+		p.printStar(5);
+		p.printTriangle(5);
+	}
+
 	public void printStar(int n) {
 
 		int i, j, k, l;

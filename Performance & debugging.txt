@@ -15,8 +15,9 @@ Q4: EXPLAIN ANALYZE vs EXPLAIN
 Ans:EXPLAIN: Does not run the query
 EXPLAIN ANALYZE: Runs the query entirely
 
-Q5: Core dumps vs Heap dump vs thread dump?
-Ans: Core dumps: JVM crashes snapshot
+Q5: Core dumps vs Heap dump vs thread dump? Types of diagnostic dumps in Java?
+Ans: Types of diagnostic dumps: Thread Dumps, Heap Dumps & Core Dumps(System Dump:OS)
+Core dumps: JVM crashes snapshot, It is a OS level problem generally visualvm not used people use GDB etc.
 Heap dump: When java app run out of memory(outOfMemoryError) or has a memory leak
 
 Q6: Java profiling?
@@ -60,3 +61,4 @@ Ans:
 
 Q15: Why we must restart our servers in productions?
 Ans: delete garbage by restart
+
