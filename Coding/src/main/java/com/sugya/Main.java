@@ -1,5 +1,6 @@
 package com.sugya;
 
+import com.sugya.algo.org.GL;
 import com.sugya.algo.org.Wip;
 import com.sugya.algo.org.SPG;
 import com.sugya.algo.stream.JavaNumericStream;
@@ -28,7 +29,8 @@ public class Main {
 //        new Wip().groupByDateAndSum();
 //        new Java17().testSwitchExpression();
 //        new Java21().testSwitchPatternMatching();
-//        new TestUtil().test();
+//        new TestUtil().processPayment();
+//        new GL().weightedStrings();
         System.out.println("---------------------------------------------------");
     }
 }

@@ -1,5 +1,9 @@
 package com.sugya.newfeature;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.SequencedCollection;
+
 public class Java21 {
 
     /**
@@ -22,6 +26,33 @@ public class Java21 {
      *
      */
     public void testSequencedCollections() {
+        SequencedCollection<String> fruits = new ArrayList<>(List.of("Banana", "Cherry"));
 
+        // Add elements at both ends
+        fruits.addFirst("Apple");   // [Apple, Banana, Cherry]
+        fruits.addLast("Date");     // [Apple, Banana, Cherry, Date]
+
+        // Retrieve first and last elements
+        System.out.println("First: " + fruits.getFirst()); // Apple
+        System.out.println("Last: " + fruits.getLast());   // Date
+
+        // Get a reversed view (not a copy; changes reflect in the original)
+        SequencedCollection<String> reversed = fruits.reversed();
+        System.out.println("Reversed: " + reversed); // [Date, Cherry, Banana, Apple]
+
+        // Remove elements from both ends
+        fruits.removeFirst(); // Removes "Apple"
+        fruits.removeLast();  // Removes "Date"
+        System.out.println("Remaining: " + fruits); // [Banana, Cherry]
     }
+
+    public void testRecordPattern() {
+        Object obj = new Point(4, 5);
+        if (obj instanceof Point(int x, int y)) {
+            System.out.println(x + y);
+        }
+    }
+}
+
+record Point(int x, int y) {
 }

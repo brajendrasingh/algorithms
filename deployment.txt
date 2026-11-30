@@ -63,8 +63,13 @@ Ans: Lambda is Event driven and trigger based, used for short lived task. We upl
 Q15: How to run a cron job in aws?
 Ans: Scheduler(EventBridge/AWS Batch) that fires at a specific time, compute target(Lambda/Fargate) that executes code.
 
-Q16: Terraform vs CloudFormation Infrastructure as Code (IaC)
+Q16: Terraform vs CloudFormation(Using YAML or JSON files) Infrastructure as Code (IaC)
 Ans: 
 
 Q17: Explain the concept of an Auto Scaling Group (ASG).  Manual scaling or Auto Scaling ?
 Ans: 
+
+Q18: Proxy servers are 2 types Reverse & Forward. Reverse proxy(NGINX & Apache HTTP Server, CloudFront) vs forward proxy(Squid, Zscaler, Cisco Secure Access, Fiddler) vs load balancer vs api gateway? 
+Ans: Reverse proxy(SSL termination point): intermediary b/w clients & backend servers. Routing based on URL patterns & rules
+Forward proxy: manage outbound requests to the internet, restrict which websites employees can access
+

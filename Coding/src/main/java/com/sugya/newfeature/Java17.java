@@ -24,7 +24,48 @@ public class Java17 {
     }
 
     public void testInstanceof() {
+        Object obj = "Hello World";
 
+        if (obj instanceof String s) {
+            System.out.println(s.toLowerCase());
+        }
+
+        if (obj instanceof String s && s.length() > 5) {
+            System.out.println(s);
+        }
+    }
+
+    public void textBlock() {
+        String json = """
+                {
+                    "name": "Raj",
+                    "role": "Developer",
+                    "skills": ["Java", "Spring Boot", "MSA", "AWS"]
+                }
+                """;
+
+        System.out.println(json);
+    }
+
+    public void testRecord() {
+        User user1 = new User(1, "Raj", "raj@example.com");
+        User user2 = new User(1, "Arya Verma", "aryav@example.com");
+
+        System.out.println(user1.name());
+
+        // Auto-generated toString()
+        System.out.println(user1);
+
+        // Auto-generated equals() compares values, not references
+        System.out.println(user1.equals(user2));
     }
 }
 
+record User(int id, String name, String email) {
+    public User {
+        if (email == null || !email.contains("@")) {
+            throw new IllegalArgumentException("Email id is wrong");
+        }
+        email = email.trim().toLowerCase();
+    }
+}

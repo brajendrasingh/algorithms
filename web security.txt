@@ -18,3 +18,9 @@ Ans: mask info in logs
 
 Q7: Redacting a secrets
 Ans:
+
+Q8:
+Ans:
+
+Q9:
+Ans:

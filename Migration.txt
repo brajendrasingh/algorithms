@@ -18,6 +18,6 @@ Ans:-
 Q: Spring xml to annotation based upgration
 Ans:-
 
-Q:
+Q: Cors issue in upgration
 Ans:-
 
